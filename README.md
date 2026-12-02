@@ -14,3 +14,12 @@ Part 1: `0.008285000 seconds user`
 
 Part 2: `0.007817000 seconds user`
 
+
+## Day 02: \*\*
+
+**Step through string in increments**
+
+Part 1: `0.020496406 seconds user`
+
+Part 2: `0.020785118 seconds user`
+
