@@ -23,3 +23,13 @@ Part 1: `0.020496406 seconds user`
 
 Part 2: `0.020785118 seconds user`
 
+
+## Day 03: \*\*
+
+**Count squares in grid rotated by any any rational angle**
+
+Part 1: `0.453883000 seconds user`
+
+Part 2: `6.886174000 seconds user`
+
+
