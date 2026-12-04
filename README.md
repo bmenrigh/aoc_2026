@@ -33,3 +33,12 @@ Part 1: `0.453883000 seconds user`
 Part 2: `0.255497000 seconds user`
 
 
+## Day 04: \*\*
+
+**Divide a string into identical repeating segments, allowing for wildcard character**
+
+Part 1: `0.011464611 seconds user`
+
+Part 2: `0.012587651 seconds user`
+
+
