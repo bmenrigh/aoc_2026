@@ -30,6 +30,6 @@ Part 2: `0.020785118 seconds user`
 
 Part 1: `0.453883000 seconds user`
 
-Part 2: `6.886174000 seconds user`
+Part 2: `0.255497000 seconds user`
 
 
