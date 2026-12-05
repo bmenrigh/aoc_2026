@@ -42,3 +42,12 @@ Part 1: `0.011464611 seconds user`
 Part 2: `0.012587651 seconds user`
 
 
+## Day 05: \*\*
+
+**Given a list of numerical operations, find the reachable values after 3, or unlimited number of applications**
+
+Part 1: `0.021594000 seconds user`
+
+Part 2: `0.028904711 seconds user`
+
+
