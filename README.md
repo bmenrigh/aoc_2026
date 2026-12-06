@@ -51,3 +51,12 @@ Part 1: `0.021594000 seconds user`
 Part 2: `0.028904711 seconds user`
 
 
+## Day 06: \*\*
+
+**Given a grid of points, find the coordinate of the middle point, or point with label "2026"**
+
+Part 1: `0.018923000 seconds user`
+
+Part 2: `0.013675000 seconds user`
+
+
