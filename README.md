@@ -60,3 +60,18 @@ Part 1: `0.018923000 seconds user`
 Part 2: `0.013675000 seconds user`
 
 
+## Day 07: \*\*
+
+**A logic puzzle in a 2D grid via relationships. WIP**
+
+
+
+## Day 08: \*\*
+
+**Given a seed string, expand it deterministically. Find substring at given length and offset.**
+
+Part 1: `0.009622000 seconds user`
+
+Part 2: `0.007866000 seconds user`
+
+
